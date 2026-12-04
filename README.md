@@ -1,141 +1,85 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f6feb,100:8957e5&height=220&section=header&text=Nikhil%20%7C%20Nikhil00437&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Building%20autonomous%2C%20local-first%20AI%20systems&descSize=18&descColor=c9d1d9&descAlignY=55&animation=fadeIn" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1117,45:1e2530,100:b8ff5c&height=200&section=header&text=NIKHIL%20%7C%20%40Nikhil00437&fontSize=40&fontColor=ffffff&fontAlignY=35&desc=LOCAL-FIRST%20AI%20%7C%20ON-DEVICE%20INTELLIGENCE&descSize=17&descColor=eef2f7&descAlignY=56&animation=fadeIn" width="100%" alt="Nikhil — local-first AI engineer"/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I%27m+Nikhil+%F0%9F%91%8B;I+build+AI+that+runs+on+your+machine;Privacy+is+a+feature%2C+not+a+setting;Self-modifying+systems+%7C+Multimodal+tools;Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+PyQt5&font=JetBrains+Mono&center=true&width=760&height=60&color=b8ff5c&vCenter=true&multiline=true&pause=1000&duration=3000&repeat=true" alt="Typing introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Hi+I'm+Nikhil+%F0%9F%91%8B;Local-First+AI+Agent+Builder;Privacy-Focused+Desktop+Companions;Self-Modifying+Systems+%7C+Multimodal+AI;Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+PyQt5&font=Fira+Code&center=true&width=720&height=60&color=8957E5&vCenter=true&multiline=true&pause=1000&duration=3000&repeat=true" alt="Typing SVG"/>
-
-<br/>
-
-<a href="https://github.com/Nikhil00437"><img src="https://img.shields.io/badge/GitHub-Nikhil00437-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://slime-ai-rho.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-slime--ai-8957E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
-<img src="https://komarev.com/ghpvc/?username=Nikhil00437&label=Profile+Views&color=8957E5&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/badge/Status-Building_on_device_AI-00d4aa?style=for-the-badge&logo=robotframework&logoColor=white" alt="Status"/>
+<a href="https://github.com/Nikhil00437"><img src="https://img.shields.io/badge/GitHub-@Nikhil00437-0e1117?style=for-the-badge&logo=github&logoColor=b8ff5c" alt="GitHub"/></a>
+<a href="https://nikhil00437.github.io/PROFILE/"><img src="https://img.shields.io/badge/Portfolio-live-4b63ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://slime-ai-rho.vercel.app/"><img src="https://img.shields.io/badge/Demo-slime--ai-b8ff5c?style=for-the-badge&logo=vercel&logoColor=0e1117" alt="Live demo"/></a>
+<img src="https://komarev.com/ghpvc/?username=Nikhil00437&label=Profile+views&color=b8ff5c&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Status-building_on_device-0e1117?style=for-the-badge&logo=robotframework&logoColor=b8ff5c" alt="Status"/>
 
 </div>
 
 ---
 
-## 🧠 Who I Am
+## VOL. 00 — THE SIGNAL
 
-<div align="center">
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Coding GIF"/>
+> **Nikhil** — independent builder of autonomous, privacy-first AI that runs entirely on-device.
+> I make tools that *think, remember, and refine themselves*: a desktop companion that proposes and rolls back its own code, an image editor with on-device Stable Diffusion, and a React workspace that orchestrates local models.
 
-I'm **Nikhil**, an independent builder obsessed with **autonomous, privacy-first AI systems** that run entirely on-device.
+> [!NOTE]
+> **Design axiom:** *If the cloud goes down, my tools should still work.*
 
-I design tools that *think, remember, and improve themselves* — from a desktop assistant that proposes and rolls back its own code changes, to a creative image editor with on-device Stable Diffusion, to a React-based agent workspace that orchestrates local LLMs.
-
-> *"If the cloud goes down, my tools should still work."*
-
-</div>
-
-<br clear="right"/>
-
-### ⚡ Quick Facts
-
-| 📊 Metric | 🚀 Mission | 🛠️ Default Stack |
+| METRIC | MISSION | DEFAULT STACK |
 |:---:|:---|:---|
-| **20** public repos (0 forks) | Local-first, on-device AI | **Python**, **TypeScript** |
-| **2** followers · **8** following | Privacy over convenience | **React**, **PyQt5** |
-| **Active 2025 → 2026** | Self-modifying systems | **FastAPI**, **Vite** |
-| **Open source** (MIT/Apache) | Multimodal by default | **LM Studio**, **Ollama** |
+| 20 public repos · 0 forks | Local-first, on-device AI | Python · TypeScript |
+| Active 2025 → 2026 | Privacy over convenience | React · PyQt5 |
+| Open source (MIT / Apache) | Self-modifying systems | FastAPI · Vite |
+| Building in public | Multimodal by default | LM Studio · Ollama |
 
 ---
 
-## 🎯 What I Build
+## VOL. 01 — CAPABILITIES
 
 ```text
-┌─────────────────────────────────────────────────────────────────────┐
-│  🤖  Autonomous AI Agents       🧠  Layered memory & personalities   │
-│  🖥️  Desktop AI Companions      🎨  Multimodal (text + voice + image)│
-│  🔄  Self-Modifying Systems     🎮  Gamified tool leveling           │
-│  🕷️  Local web automation       🧩  File-system "Vaults"             │
-└─────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────┐
+│  AUTONOMOUS AGENTS       │  Layered memory + persistent personalities │
+│  DESKTOP AI COMPANIONS   │  Text, voice, image — one local runtime     │
+│  SELF-MODIFYING SYSTEMS  │  Observe → propose → approve → rollback    │
+│  LOCAL WEB AUTOMATION    │  Filesystem "Vaults", Playwright, Crawl4AI  │
+│  CREATIVE GENERATIVE TOOLS│ On-device diffusion, editing, undo stacks  │
+└──────────────────────────────────────────────────────────────────────┘
 ```
 
-- 🏠 **On-device execution** — LM Studio, Ollama, faster-whisper, diffusers
-- 🛡️ **Privacy-first** — no unnecessary cloud calls, user owns the data
-- 🎨 **Rich UX** — themes, shortcuts, undo systems, quick-action panels
-- 🧬 **Self-improving** — agents that observe, propose, and refine their own behavior
+- **On-device execution** — LM Studio, Ollama, faster-whisper, diffusers
+- **Privacy-first** — no unnecessary cloud calls; the user owns the data
+- **Rich UX** — themes, shortcuts, undo systems, quick-action panels
+- **Self-improving** — agents that observe, propose, and refine their own behaviour
 
 ---
 
-## 📊 GitHub Dashboard
+## VOL. 02 — TELEMETRY
 
 <div align="center">
 
-<img src="./assets/stats-card.svg" width="480" alt="GitHub Stats"/>
-&nbsp;&nbsp;
-<img src="./assets/streak-card.svg" width="480" alt="Streak Stats"/>
+<img src="https://github-stats-extended.vercel.app/api?username=Nikhil00437&show_icons=true&hide_border=true&bg_color=0e1117&title_color=b8ff5c&icon_color=4b63ff&text_color=eef2f7" width="460" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com/?user=Nikhil00437&hide_border=true&background=0e1117&stroke=b8ff5c&fire=b8ff5c&currStreakNum=eef2f7&sideNums=eef2f7&currStreakLabel=b8ff5c&sideLabels=eef2f7&dates=eef2f7" width="460" alt="Contribution streak"/>
 
 <br/><br/>
 
-<img src="./assets/langs-card.svg" width="480" alt="Top Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nikhil00437&layout=compact&hide_border=true&bg_color=0e1117&title_color=b8ff5c&text_color=eef2f7" width="460" alt="Top languages"/>
 
-</div>
+<br/><br/>
 
----
+<img src="./assets/activity-graph.svg" width="95%" alt="Activity graph"/>
 
-## 🏆 Trophies
+<br/>
 
-<div align="center">
+<img src="https://raw.githubusercontent.com/Nikhil00437/Nikhil00437/output/github-snake-dark.svg" alt="Contribution snake"/>
+
+<br/><br/>
+
 <img src="./assets/trophies-card.svg" width="480" alt="Trophies"/>
-</div>
-
----
-
-## 🛠️ Tech I Reach For
-
-<div align="center">
-
-### 🧠 AI / ML & Local Inference
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/LM_Studio-FF6B6B?style=for-the-badge&logo=robotframework&logoColor=white" alt="LM Studio"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-
-<br/><br/>
-
-### 🎨 Frontend & UI
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-
-<br/><br/>
-
-### 🖥️ Desktop & Backend
-<img src="https://img.shields.io/badge/PyQt5-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PyQt5"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
-
-<br/><br/>
-
-### 🗄️ Data & Infra
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code"/>
 
 </div>
 
+Cards refresh on a schedule via the workflows in `.github/workflows/`. [Full contribution graph →](https://github.com/Nikhil00437)
+
 ---
 
-## 🚀 Flagship Projects
+## VOL. 03 — THE GALLERY
 
 <div align="center">
 
@@ -143,68 +87,47 @@ I design tools that *think, remember, and improve themselves* — from a desktop
 <tr>
 <td width="50%" valign="top">
 
-### 🟣 [slime-ai](https://github.com/Nikhil00437/slime-ai)
-**Local-first AI agent orchestration workspace** — my most ambitious build.
+### PLATE 01 · [slime-ai](https://github.com/Nikhil00437/slime-ai)
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-8957E5?style=flat-square)](https://slime-ai-rho.vercel.app/)
-[![TypeScript](https://img.shields.io/badge/95%25-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)]()
-[![Python](https://img.shields.io/badge/Backend-Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
-[![Stars](https://img.shields.io/badge/⭐-1-yellow?style=flat-square)]()
-[![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)]()
-[![Updated](https://img.shields.io/badge/May_2026-00d4aa?style=flat-square)]()
+**Local-first agent orchestration workspace.** A React + Vite shell around a filesystem *Vault*, layered cognitive memory, a Personality Forge, and tools that earn XP and rank up — backed by a Python FastAPI scraper on port `11235`.
 
-A React + Vite workspace that combines a **local file-system "Vault"**, **layered cognitive memory**, a **Personality Forge**, and **gamified tool leveling** with a Python FastAPI scraper backend on port `11235`.
+![TypeScript](https://img.shields.io/badge/95%25-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python backend](https://img.shields.io/badge/Backend-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MIT](https://img.shields.io/badge/License-MIT-b8ff5c?style=flat-square)
 
-- 🧠 Multi-provider LLM support — Ollama, LM Studio, OpenAI, Anthropic, Gemini, Grok
-- 💾 File System Access API + IndexedDB fallback
-- 🕹️ Tools earn XP and rank up: **Basic → Legendary**
-- 🕷️ Playwright + Crawl4AI browser automation
-- 🔁 Autonomous agent loops with iteration & cost controls
+- Multi-provider LLMs: Ollama, LM Studio, OpenAI, Anthropic, Gemini, Grok
+- File System Access API with IndexedDB fallback
+- Playwright + Crawl4AI browser automation
+- Autonomous loops with iteration and cost controls
 
 </td>
 <td width="50%" valign="top">
 
-### 🔵 [ARIA](https://github.com/Nikhil00437/ARIA)
-**Self-modifying Windows desktop AI assistant** — privacy-first, on-device.
+### PLATE 02 · [ARIA](https://github.com/Nikhil00437/ARIA)
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
-[![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?style=flat-square)]()
-[![LM Studio](https://img.shields.io/badge/Runs_on-LM_Studio-FF6B6B?style=flat-square)]()
-[![Size](https://img.shields.io/badge/707_KB-00d4aa?style=flat-square)]()
-[![Updated](https://img.shields.io/badge/May_2026-00d4aa?style=flat-square)]()
+**Self-modifying Windows desktop assistant.** A PyQt5 companion that observes its own behaviour, proposes code changes, asks for approval, and supports rollback. Local Qwen via LM Studio on port `1234` — ~707 KB, no cloud dependency.
 
-A **PyQt5 desktop companion** that *observes its own behavior, proposes code changes, gets approval, and supports rollback*. Powered by a local Qwen model via LM Studio on port `1234`.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?style=flat-square) ![Local](https://img.shields.io/badge/Runs_on-LM_Studio-0e1117?style=flat-square&logoColor=b8ff5c)
 
-- 🔄 **Self-modification system** with rollback safety net
-- 🎙️ Voice I/O: `faster-whisper` STT + `pyttsx3` TTS
-- 🎨 Stable Diffusion 2.1 image generation
-- 📊 Live system health monitoring (CPU/RAM/disk)
-- 🧰 60+ Fabric patterns + 70+ local patterns
-- 🎯 Intent modes: chat, command, web, wiki, music, PowerShell, image_gen
+- Self-modification system with a rollback safety net
+- `faster-whisper` STT + `pyttsx3` TTS voice I/O
+- Stable Diffusion 2.1 image generation
+- Live CPU / RAM / disk health monitoring
+- 60+ Fabric patterns, 70+ local patterns; 7 intent modes
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 🟢 [PIXEDIT-image-editor](https://github.com/Nikhil00437/PIXEDIT-image-editor)
-**A polished desktop image editor with built-in AI generation.**
+### PLATE 03 · [PIXEDIT-image-editor](https://github.com/Nikhil00437/PIXEDIT-image-editor)
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]()
-[![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?style=flat-square)]()
-[![Stable Diffusion](https://img.shields.io/badge/Stable_Diffusion-FF6B6B?style=flat-square)]()
-[![Pillow](https://img.shields.io/badge/Pillow-00d4aa?style=flat-square)]()
-[![Stars](https://img.shields.io/badge/⭐-1-yellow?style=flat-square)]()
-[![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)]()
-[![Updated](https://img.shields.io/badge/Apr_2026-00d4aa?style=flat-square)]()
+**Desktop image editor with built-in on-device generation.** Load, transform, filter, and generate images from a prompt without leaving the app.
 
-A feature-rich image editor that doubles as a creative playground — load, edit, transform, *and* generate new images from text prompts without leaving the app.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyQt5](https://img.shields.io/badge/UI-PyQt5-41CD52?style=flat-square) ![Diffusion](https://img.shields.io/badge/Stable_Diffusion-0e1117?style=flat-square&logoColor=b8ff5c) ![MIT](https://img.shields.io/badge/License-MIT-b8ff5c?style=flat-square)
 
-- ✂️ Rotate/flip, filters, brightness/contrast, freehand + grid crop
-- ↩️ **20-level undo/redo** with live preview
-- ✏️ Text overlay & extensive keyboard shortcuts
-- 🎨 **On-device Stable Diffusion** text-to-image
-- 🎭 5 themes, auto-save, and a smooth editing flow
+- Rotate / flip, filters, brightness / contrast, freehand + grid crop
+- **20-level undo/redo** with live preview
+- Text overlay, extensive keyboard shortcuts, 5 themes, auto-save
+- On-device Stable Diffusion text-to-image
 
 </td>
 </tr>
@@ -214,9 +137,23 @@ A feature-rich image editor that doubles as a creative playground — load, edit
 
 ---
 
-## 📚 Other Notable Work
+## VOL. 04 — THE STACK
 
-<div align="center">
+| DOMAIN | TOOLS |
+|:---|:---|
+| **AI / local inference** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![LM Studio](https://img.shields.io/badge/LM_Studio-0e1117?style=flat-square&logo=robotframework&logoColor=b8ff5c) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Frontend / UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Desktop / backend** | ![PyQt5](https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) |
+| **Data / infra** | ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white) |
+
+---
+
+## VOL. 05 — THE ARCHIVE
+
+<details>
+<summary><b>Earlier work</b> — the journey before the local-AI era (13 repos)</summary>
+
+<br/>
 
 | Repository | What it is | Stack | Updated |
 |:---|:---|:---|:---:|
@@ -225,7 +162,7 @@ A feature-rich image editor that doubles as a creative playground — load, edit
 | [authcrudpractice](https://github.com/Nikhil00437/authcrudpractice) | Auth + CRUD practice | HTML | Feb 2026 |
 | [screenshot-web-with-url-](https://github.com/Nikhil00437/screenshot-web-with-url-) | Web screenshot utility | Python | Feb 2026 |
 | [cap](https://github.com/Nikhil00437/cap) | Capture / computer vision experiments | Python | Feb 2026 |
-| [shiny-winner](https://github.com/Nikhil00437/shiny-winner) | Data analysis project | Jupyter | Jan 2026 |
+| [shiny-winner](https://github.com/Nikhil00437/shiny-winner) | Data analysis | Jupyter | Jan 2026 |
 | [emotional-analysis](https://github.com/Nikhil00437/emotional-analysis) | Sentiment / emotion analysis | — | Jan 2026 |
 | [discordquestcompletionmodified](https://github.com/Nikhil00437/discordquestcompletionmodified) | Modified Discord quest script | — | Jan 2026 |
 | [anomaly-detection-smsvuandt-](https://github.com/Nikhil00437/anomaly-detection-smsvuandt-) | Anomaly detection ML | Python | Jan 2026 |
@@ -234,47 +171,32 @@ A feature-rich image editor that doubles as a creative playground — load, edit
 | [movie_recommendation_small](https://github.com/Nikhil00437/movie_recommendation_small) | Classic ML recommender | Python | Aug 2025 |
 | [slime](https://github.com/Nikhil00437/slime) | Placeholder (Apache 2.0) | — | Apr 2026 |
 
-<sub>Plus ~4 smaller learning repos. Most predate the local-AI era — they document the journey, not the destination.</sub>
+<sub>Plus ~4 smaller learning repos. They document the journey, not the destination.</sub>
 
-</div>
-
----
-
-## 🐍 Contribution Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil00437&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=8957e5&line=8957e5&point=00d4aa&area=true&area_color=00d4aa" width="95%" alt="Activity Graph"/>
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://github.com/Nikhil00437/Nikhil00437/blob/output/github-user-contribution.svg" alt="snake gif"/>
-</p>
-
+</details>
 
 ---
 
-## 🔭 Currently Exploring
+## VOL. 06 — THE HORIZON
 
 ```diff
-+ 🧠 Agent orchestration patterns (LangChain / LlamaIndex style)
-+ 🔗 Cross-pollinating slime-ai ⇄ ARIA — same memory, different shells
-+ 🪟 Making desktop tools cross-platform (Windows → macOS / Linux)
-+ 🖼️ More creative on-device generative tools
-+ 🧪 CI/CD, testing, and packaging for Python desktop apps
-- ⛔ Cloud-dependent "AI" wrappers — no thanks
++ Agent orchestration patterns (LangChain / LlamaIndex style)
++ Cross-pollinating slime-ai ⇄ ARIA — same memory, different shells
++ Making desktop tools cross-platform (Windows → macOS / Linux)
++ More creative on-device generative tools
++ CI/CD, testing, and packaging for Python desktop apps
+- Cloud-dependent "AI" wrappers — no thanks
 ```
 
 ---
 
-## 📫 Connect
+## VOL. 07 — CONTACT
 
 <div align="center">
 
 <a href="https://github.com/Nikhil00437"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://nikhil00437.github.io/slime-ai/"><img src="https://img.shields.io/badge/Portfolio-slime--ai-8957E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<img src="https://img.shields.io/badge/Status-Open_to_collab-00d4aa?style=for-the-badge&logo=handshake&logoColor=white" alt="Status"/>
+<a href="https://nikhil00437.github.io/PROFILE/"><img src="https://img.shields.io/badge/Portfolio-PROFILE-4b63ff?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<img src="https://img.shields.io/badge/Status-open_to_collab-0e1117?style=for-the-badge&logo=handshake&logoColor=b8ff5c" alt="Open to collaboration"/>
 
 <br/><br/>
 
@@ -284,8 +206,8 @@ A feature-rich image editor that doubles as a creative playground — load, edit
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer&text=Thanks+for+visiting!%20%E2%9C%A8&fontSize=22&fontColor=ffffff&fontAlignY=40" width="100%" alt="Footer Wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:b8ff5c,50:4b63ff,100:0e1117&height=110&section=footer&text=Thanks+for+visiting&fontSize=22&fontColor=ffffff&fontAlignY=38" width="100%" alt="Footer wave"/>
 
 <div align="center">
-<sub>⭐ If any of my work resonates, a star goes a long way.</sub>
+<sub>If any of this resonates, a star goes a long way.</sub>
 </div>

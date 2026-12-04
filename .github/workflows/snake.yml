@@ -50,7 +50,8 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          # Keep the activity graph SVG published by activity-graph.yml
           keep_files: true
-          force_orphan: true
+          force_orphan: false
           # Disable Jekyll so SVGs render with the correct MIME type
           enable_jekyll: false
