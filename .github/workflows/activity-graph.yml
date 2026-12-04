@@ -1,0 +1,35 @@
+name: 📈 Update Activity Graph
+
+# Generates the activity graph SVG and commits it to assets/activity-graph.svg.
+# Action reference: https://github.com/maurodesouza/github-readme-activity-graph-action
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate activity graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: ${{ github.repository_owner }}
+          options: 'bg_color=0e1117&color=eef2f7&title_color=b8ff5c&line=b8ff5c&point=4b63ff&area=true&area_color=1e2530&hide_border=true'
+          output_path: assets/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit activity graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-graph.svg
+          git commit -m "chore: refresh activity graph" || echo "No changes to commit"
+          git push
